@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css">
+    <title> SSL Certificates Page </title>
+</head>
+<body class="pagebackground">
+    <section class="navbuttoncontainer">
+        <button class="navbuttons" onclick="window.location.href='index.html'"> Home Page </button>
+        <button class="navbuttons" onclick="window.location.href='domains.html'"> Domain Name Info </button>
+        <button class="navbuttons" onclick="window.location.href='hostingtypes.html'"> Hosting Types </button>
+        <button class="navbuttons" onclick="window.location.href='managedvunmanaged.html'"> Managed vs Unmanaged </button>
+        <button class="navbuttons" onclick="window.location.href='SSLcerts.html'"> SSL Certificates </button>
+        <button class="navbuttons" onclick="window.location.href='comparisons.html'"> Provider Comparisons </button>
+        <button class="navbuttons" onclick="window.location.href='freehosting.html'"> Free Hosting </button>
+    </section>
+    <header class="pageheaders">
+        SSL Certificates
+    </header>
+    <h2 class="sectionheaders"> What are SSL Certificates? </h2>
+    <p> According to CloudFlare a SSL Certificate is an encryption-based internet security protocol.  It was developed in 1995 by Netscape with the purpose of establishing privacy, authentication and data integrity in internet communications.  You can tell if a website has implemented an SSL certificate if its web address starts with "HTTPS" or "Hypertext Transfer Protocol Secure" instead of "HTTP" or "Hypertext Transfer Protocol"</p>
+    <h2 class="sectionheaders"> How do they imporve security? </h2>
+    <p> In order to improve security, SSL encrypts the data that is transmitted across the internet.  This essentially means that anyone that trys to steal the information by stopping it and receiveing it while it is being transmitted will only see bunch of randomly mixed characters that is nearly possible to decrypt.  SSL initiates an authentication method called a handshake between the two communicating devices that ensures both devices are who they are claiming to be before any information and data is transmitted.  SSL also digitally signs data before it is transmitted in order to provide some integrity.  Digitally signing the data before it is transmitted ensures that the data is not tampered with during the transmittion progress.</p>
+    <h2 class="sectionheaders"> Different types? </h2>
+    <p> There are three different kinds of SSL certificates:</p>
+    <ol>
+        <li> Domain Validated (DV) </li>
+        <li> Orginization Validated (OV) </li>
+        <li> Extended Validation (EV) </li>
+    </ol>
+    <h3> Domain Validated (DV) </h3>
+    <p> Domain Validated SSL checks that the applicant has the right to use a specific domain name.  DV certificates share the same browser recognition with Orginization Validated SSL certificates but have the advantage of being issued almsot immediately becaause they don't require the submittion of comapany paperwork.  This reason makes DV the best choice for companies looking for low cost SSL quickly, without having to submit any offical paperwork.</p>
+    <h3> Orginization Validated (OV) </h3>
+    <p> An OV certificate does the same check that the applicant has the right to a specific domain name, but also has an additional step in vetting and orginization.  The vetted comapny information is displayed to users so they can see who is behind the site and to enhance trust in the website and the company it belongs to.</p>
+    <h3> Extended Validation (EV) </h3>
+    <p> A EV certificate does the same thing as the DV and OV when it comes to checking the users right to use the domain name, but does a much more thorough vetting of the orignization it is being used by.  According to GlobalSign.com, EV certificates have strictly defined guidelines that must be followed in order to it can be issued.</p>
+    <ol>
+        <li> Verifying the legal, physical and operational existence of the entity </li>
+        <li> Verifying that the identity of the entity matches official records </li>
+        <li> verifying that the entity has exclusive right to use the domain specified in the EV SSL Certificate </li>
+        <li> and verifying that the entity has properly authorized the issuance of the EV SSL Certificate </li>
+    </ol>
+    <p> Ev certificates are available for all kinds of businsesses, it can even include government entities and both unincorporated and incorporated businsesses.  There is a second set of guidleline that are repeated yearly to ensure the integrity of this security process.</p>
+    <h2 class="sectionheaders"> What is "Lets Encrypt"? </h2>
+    <p> "Lets Encrypt" is a free, automated and open certificate authority that allows people to obtain free and fast SSL certificates in order to enable HTTPS for their website in the most user friendly way.  Their goal is to make browsing the internet and using all kinds of websites as safe as posible.  According to the "Lets Encrypt" website their key principles are:</p>
+    <ol>
+        <li> Free: Anyone who owns a domain name can use Let's Encrypt to obtain a trusted certificate at zero cost.</li>
+        <li> Automatic: Software running on a web server can interact with Let's Encrypt to painlessly obtain a certificate, securely configure it for use, and automatically take care of renewal.</li>
+        <li> Secure: Let's Encrypt will serve as a platform for advancing TLS security best practices, both on the CA side and by helping site operators properly secure their servers.</li>
+        <li> Transparent: All certificates issued or revoked will be publicly recorded and available for anyone to inspect.</li>
+        <li> Open: The automatic issuance and renewal protocol is published as an open standard that others can adopt.</li>
+        <li> Cooperative: Much like the underlying Internet protocols themselves, Let's Encrypt is a joint effort to benefit the community, beyond the control of any one organization.</li>
+    </ol>
+</body>
+</html>

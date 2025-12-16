@@ -1,0 +1,96 @@
+/* General Styleing */
+.navbuttons{
+    border: 0;
+    background-color: rgb(141, 145, 199);
+    color: rgb(33, 34, 39);
+    padding: 10px 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 3px;
+}
+.navbuttons:hover{
+    transform: scale(110%);
+    cursor: pointer;
+}
+.navbuttons:active{
+    transform: scale(90%);
+    background-color: rgb(110, 117, 168);
+    color: rgb(33, 34, 39);
+}
+.backbutton{
+    border: 0;
+    background-color: rgb(141, 145, 199);
+    color: rgb(33, 34, 39);
+    padding: 10px 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 3px;
+    width: 412px;
+}
+.backbutton:hover{
+    transform: scale(110%);
+    cursor: pointer;
+}
+.backbutton:active{
+    transform: scale(90%);
+    background-color: rgb(110, 117, 168);
+    color: rgb(33, 34, 39);
+}
+.pagebackground{
+    background-color: rgb(176, 218, 241);
+}
+.navbuttoncontainer{
+    text-align: center;
+}
+.pageheaders{
+    color: rgb(23, 10, 28);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 9em;
+    text-align: center;
+}
+.sectionheaders{
+    text-decoration: underline;
+    color: rgb(23, 10, 28);
+}
+.sharedimage{
+    width: 500px;
+    height: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.vpshostingimage{
+    width: 500px;
+    height: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.dedicatedimage{
+    width: 500px;
+    height: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Home Page */
+.homepagedefo{
+    color: rgb(23, 10, 28);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+/* Table */
+.tablefootnote{
+    margin-top: -2px;
+    text-align: center;
+}
+.domaintable{
+    background-color: rgb(141, 145, 199);
+    border-color: rgb(33, 34, 39);
+    border: 2px solid;
+}
+.domaintable th,
+.domaintable td{
+    border: 2px solid;
+    border-color: rgb(33, 34, 39);
+}

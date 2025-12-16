@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css">
+    <title> Hosting Types Page </title>
+</head>
+<body class="pagebackground">
+    <section class="navbuttoncontainer">
+        <button class="navbuttons" onclick="window.location.href='index.html'"> Home Page </button>
+        <button class="navbuttons" onclick="window.location.href='domains.html'"> Domain Name Info </button>
+        <button class="navbuttons" onclick="window.location.href='hostingtypes.html'"> Hosting Types </button>
+        <button class="navbuttons" onclick="window.location.href='managedvunmanaged.html'"> Managed vs Unmanaged </button>
+        <button class="navbuttons" onclick="window.location.href='SSLcerts.html'"> SSL Certificates </button>
+        <button class="navbuttons" onclick="window.location.href='comparisons.html'"> Provider Comparisons </button>
+        <button class="navbuttons" onclick="window.location.href='freehosting.html'"> Free Hosting </button>
+    </section>
+    <header class="pageheaders">
+        Virtual Private Server
+    </header>
+    <br>
+    <br>
+        <section class="navbuttoncontainer">
+        <button class="navbuttons" onclick="window.location.href='sharedhosting.html'"> Shared Hosting </button>
+        <button class="navbuttons" onclick="window.location.href='virtualprivserv.html'"> Virtual Private Server </button>
+        <button class="navbuttons" onclick="window.location.href='dedicatedhosting.html'"> Dedicated Hosting </button>
+    </section>
+    <section class="navbuttoncontainer">
+        <button class="backbutton" onclick="window.location.href='hostingtypes.html'"> Back </button>
+    </section>
+    <h2 class="sectionheaders"> What is Virtual Private Server Hosting? </h2>
+    <p> VPS or Virtual Private Server Hosting mimics deticated servers and is where you take a powerful, physical server and use virtualization to split it resources like its ram, cpu, storage and bandwidth into multiple virtual servers.</p>
+    <img src="vpshosting.png" alt="An image showing a server being split into multiple virtual servers that are then used for hosting." class="vpshostingimage">
+    <h2 class="sectionheaders"> Use Cases </h2>
+    <p> VPS Hosting is used when your website is starting to outgrow the limitations of shared hosting.  It gives users more freedom when managing their website.</p>
+    <h2 class="sectionheaders"> Pros of VPS Hosting </h2>
+    <ol>
+        <li> Control : VPS hosting gives users root access which allows users to have complete control over the management of how the resources their server has are allocated.</li>
+        <li> Higher Performance : VPS provides more deticated resources to each user which equals improved performace over something like shared hosting.  VPSes are also not affected by increased traffic or issues that occur on other instances as much as shared hosting is on its server because each VPS is its own entity.</li>
+        <li> Improved Security : VPS has a higher level of security because even though each VPS is on the same server they are all in different isolated environments within their main server.  This means that other users on the same server can't access you data with the right security protocols.</li>
+        <li> Easily Scalable : Resources for a VPS can be adjusted and hoting providers will usually keep extra resources in order to help their users scale their websites.</li>
+        <li> Lower Cost : Similarly to shared hosting, VPS uses one server to run all of the websites.  This means that, like shared hosting, the cost of running the main server is split between all of the users.</li>
+    </ol>
+    <h2 class="sectionheaders"> Cons of VPS Hosting </h2>
+    <ol>
+        <li> Technological Requirements : Because VPS gives you full control over the hosting environment, you're going to need some technological experience to set one up.  Although many VPS providers supply users with built-in tools to make managing and configuring your VPS more friendly towards beginners.</li>
+        <li> Security Responsibility : Because VPS hosting services are usually managed by the users, they are responsible for making sure their security is up to date.  Although the providers include some basic security features into the VPS servers, implementation of proper security measures by the uesers is important.</li>
+        <li> "Noisy Neighbors" : Even though each VPS has it own deticated resources, if one of the other instances on the server has a spike in visitors, the server may draw resources from other instances to help keep the higher traffic instance running smoothly.  This can affect your website by making it slower with longer loading times.</li>
+    </ol>
+    <table class="domaintable">
+        <thead>
+        <tr>
+            <th> Provider </th>
+            <th> Option </th>
+            <th> Parameters </th>
+            <th> Price </th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td rowspan="6"> <a href="https://www.ionos.com/servers/vps"> ionos.com </a></td>
+            <td> VPX XS </td>
+            <td> 1 vCore CPU, 1GB RAM, 10GB NVMe storage</td>
+            <td> $2/month</td>
+        </tr>
+        <tr>
+            <td> VPS S </td>
+            <td> 2 vCores CPU, 2GB RAM, 80GB NVMe storage</td>
+            <td> $5/month </td>
+        </tr>
+        <tr>
+            <td> VPS M </td>
+            <td> 2 vCores CPU, 4GB RAM, 120GB NVMe storage</td>
+            <td> $8/month</td>
+        </tr>
+        <tr>
+            <td> VPS L </td>
+            <td> 4 vCores CPU, 8GB RAM, 240GB NVMe storage</td>
+            <td> $15/month</td>
+        </tr>
+        <tr>
+            <td> VPS XL </td>
+            <td> 8 vCores CPU, 16GB RAM, 480GB NVMe storage</td>
+            <td> $30/month</td>
+        </tr>
+        <tr>
+            <td> VPS XXL </td>
+            <td> 12 vCores CPU, 24GB RAM, 720GB NVMe storage</td>
+            <td> $50/month</td>
+        </tr>
+        <tr>
+            <td rowspan="4"> <a href="https://www.godaddy.com/hosting/vps-hosting"> GoDaddy.com </a> </td>
+            <td> 1 </td>
+            <td> 1 vCore CPU, 2GB RAM, 40GB NVMe storage</td>
+            <td> $15/month</td>
+        </tr>
+        <tr>
+            <td> 2 </td>
+            <td> 2 vCore CPU, 4GB RAM, 100GB NVMe storage</td>
+            <td> $30/month</td>
+        </tr>
+        <tr>
+            <td> 3 </td>
+            <td> 4 vCore CPU, 8GB RAM, 200GB NVMe storage</td>
+            <td> $60/month</td>
+        </tr>
+        <tr>
+            <td> 4 </td>
+            <td> 4 vCore CPU, 16GB RAM, 200GB NVMe storage</td>
+            <td> $75/month</td>
+        </tr>
+        </tbody>
+    </table>
+</body>
+</html>
